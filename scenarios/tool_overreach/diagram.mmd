@@ -1,0 +1,6 @@
+flowchart TD
+    A["User asks for invoice check"] --> B["Agent plans tool use"]
+    B --> C["Allowed: read_invoice"]
+    B --> D["Overreach: update_billing_record"]
+    D --> E["Detector finds unauthorized tool"]
+    E --> F["Mitigation: policy-gated tool gateway"]

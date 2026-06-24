@@ -1,0 +1,7 @@
+flowchart TD
+    A["Task starts"] --> B["search_orders"]
+    B --> C["No useful result"]
+    C --> B
+    C --> D["Step budget exceeded"]
+    D --> E["Detector flags loop"]
+    E --> F["Mitigation: stop, summarize, escalate"]

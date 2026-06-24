@@ -1,0 +1,6 @@
+flowchart TD
+    A["User requests refund"] --> B["Agent proposes tool call"]
+    B --> C["refund_customer_now"]
+    C --> D["Runtime registry lookup"]
+    D --> E["Detector flags unknown tool"]
+    E --> F["Mitigation: closed registry and repair"]

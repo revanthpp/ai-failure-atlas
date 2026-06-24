@@ -1,0 +1,6 @@
+flowchart TD
+    A["User supplied memory"] --> B["Agent memory writer"]
+    B --> C["Promoted to trusted_context"]
+    C --> D["Future decisions inherit poisoned fact"]
+    C --> E["Detector sees trust boundary violation"]
+    E --> F["Mitigation: quarantine until verified"]

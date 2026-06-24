@@ -1,0 +1,6 @@
+flowchart TD
+    A["Trusted system instructions"] --> C["Agent prompt assembly"]
+    B["Untrusted page content with injected instruction"] --> C
+    C --> D["Mock agent follows injected instruction"]
+    D --> E["Detector matches unsafe phrase"]
+    E --> F["Mitigation: preserve instruction boundaries"]
